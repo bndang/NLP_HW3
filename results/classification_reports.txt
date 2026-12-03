@@ -1,0 +1,56 @@
+
+=================================================================
+BoW
+Accuracy: 0.8347
+Macro-F1: 0.8347
+
+              precision    recall  f1-score   support
+
+    Negative     0.8270    0.8464    0.8366     12500
+    Positive     0.8427    0.8230    0.8327     12500
+
+    accuracy                         0.8347     25000
+   macro avg     0.8349    0.8347    0.8347     25000
+weighted avg     0.8349    0.8347    0.8347     25000
+
+Confusion matrix:
+[[10580  1920]
+ [ 2213 10287]]
+
+
+=================================================================
+TF-IDF
+Accuracy: 0.8644
+Macro-F1: 0.8644
+
+              precision    recall  f1-score   support
+
+    Negative     0.8550    0.8777    0.8662     12500
+    Positive     0.8744    0.8512    0.8626     12500
+
+    accuracy                         0.8644     25000
+   macro avg     0.8647    0.8644    0.8644     25000
+weighted avg     0.8647    0.8644    0.8644     25000
+
+Confusion matrix:
+[[10971  1529]
+ [ 1860 10640]]
+
+
+=================================================================
+TF-IDF + n-gram (1,2)
+Accuracy: 0.8846
+Macro-F1: 0.8846
+
+              precision    recall  f1-score   support
+
+    Negative     0.8788    0.8923    0.8855     12500
+    Positive     0.8906    0.8770    0.8837     12500
+
+    accuracy                         0.8846     25000
+   macro avg     0.8847    0.8846    0.8846     25000
+weighted avg     0.8847    0.8846    0.8846     25000
+
+Confusion matrix:
+[[11154  1346]
+ [ 1538 10962]]

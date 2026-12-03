@@ -1,0 +1,4 @@
+Feature,Model,Accuracy,Macro-F1
+BoW,Linear SVM (LinearSVC),0.83468,0.8346572887897366
+TF-IDF,Linear SVM (LinearSVC),0.86444,0.8644162324909568
+"TF-IDF + n-gram (1,2)",Linear SVM (LinearSVC),0.88464,0.8846331953889837
